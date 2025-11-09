@@ -1,0 +1,187 @@
+{
+  "main": {
+    "id": "249bd7731ac2d69b",
+    "type": "split",
+    "children": [
+      {
+        "id": "161cb304cb68583b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "506353b0494eaa64",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Readme.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Readme"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "99b2d9ecba01f5a2",
+    "type": "split",
+    "children": [
+      {
+        "id": "a9d05d43e66d51e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc4e8dbcbadb5b13",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ef582c0b84fbc126",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "99470f50255d742f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "e08f434ee43e1920",
+    "type": "split",
+    "children": [
+      {
+        "id": "e8eae97959313d65",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "13ef389edab049d2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Readme.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Readme"
+            }
+          },
+          {
+            "id": "398fdbdd4b086c13",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Readme.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Readme"
+            }
+          },
+          {
+            "id": "d9b67a84c3eb3c4d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7ad2d7ac19172662",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Readme.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Readme"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "506353b0494eaa64",
+  "lastOpenFiles": [
+    "_tmp_95346_919528ef4f6f8fb0d8b8cfdd442d9627",
+    "dist/tsconfig.build.tsbuildinfo",
+    "dist/polymarket/dto/polymarketResponse.dto.d.ts",
+    "dist/polymarket/dto/polymarketResponse.dto.js",
+    "dist/polymarket/dto/polymarketResponse.dto.js.map",
+    "dist/main.d.ts",
+    "dist/main.js",
+    "dist/main.js.map",
+    "dist/app.module.d.ts",
+    "dist/app.module.js",
+    "dist/app.module.js.map"
+  ]
+}
